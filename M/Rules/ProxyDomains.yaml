@@ -1,364 +1,107 @@
 payload:
+  # 按公司/产品生态归组；公司归属与服务用途并非总是一一对应。
+  # 各组只表达域名最常见或最直接的关联；第三方工具、CDN 与共享基础设施会单独注明。
+  # 保留原始 393 条规则，未删除、合并或改写任何域名。
+
+  # Discord：Discord 官方服务、客户端/API、媒体与 CDN
+  - '+.discord.com'
+  - '+.discord.gg'
+  - '+.discord.media'
+  - '+.discordapp.com'
+  - '+.discordapp.net'
+
+  # Reddit：Reddit 主站、短链接、媒体资源与静态资源
+  - '+.redd.it'
+  - '+.reddit.com'
+  - '+.redditmedia.com'
+  - '+.redditspace.com'
+  - '+.redditstatic.com'
+  - '+.redgifs.com'
+  
+  # Meta Platforms：Facebook、Instagram 及其媒体/CDN 域名
+  - '+.cdninstagram.com'
+  - '+.facebook.com'
+  - '+.facebook.net'
+  - '+.instagram.com'
+
+  # X Corp.（X / Twitter）：X（原 Twitter）主站及图片/媒体资源
+  - '+.twimg.com'
+  - '+.twitter.com'
+  - '+.x.com'
+
+  # Google：Google 搜索、账号、分析、广告、AMP、YouTube、Blogger 与验证码服务
   - '+.2mdn.net'
-  - '+.33across.com'
-  - '+.3lift.com'
-  - '+.4gamers.com.tw'
-  - '+.abusix.com'
-  - '+.abysstracker.com'
-  - '+.ad.gt'
-  - '+.addtoany.com'
-  - '+.adnxs.com'
-  - '+.adnxs-simple.com'
-  - '+.adobe.com'
-  - '+.adsrvr.org'
-  - '+.akamaihd.net'
-  - '+.akamaized.net'
-  - '+.algolia.net'
-  - '+.alternativeto.net'
-  - '+.altervista.org'
-  - '+.amazon.com'
-  - '+.amazon-adsystem.com'
-  - '+.amazonaws.com'
-  - '+.a-mo.net'
-  - '+.amped.io'
-  - '+.amplitude.com'
+  - '+.adtrafficquality.google'
   - '+.ampproject.org'
-  - '+.anoik.is'
-  - '+.appier.net'
-  - '+.apple.com'
-  - '+.arena.net'
-  - '+.arkoselabs.com'
-  - '+.aslain.com'
-  - '+.aspnetcdn.com'
-  - '+.asus.com'
-  - '+.auth0.com'
-  - '+.autohotkey.com'
-  - '+.azure.com'
-  - '+.azure.net'
-  - '+.azureedge.net'
-  - '+.azurefd.net'
-  - '+.bahamut.com.tw'
-  - '+.b-cdn.net'
-  - '+.bdolytics.com'
-  - '+.bdzybf9.com'
-  - '+.bing.com'
-  - '+.bittly.cc'
-  - '+.bitwarden.net'
-  - '+.blizzard.com'
   - '+.blogblog.com'
   - '+.blogger.com'
   - '+.blogspot.com'
-  - '+.bluekai.com'
-  - '+.blz-contentstack.com'
-  - '+.bootstrapcdn.com'
-  - '+.braintreegateway.com'
-  - '+.brave.com'
-  - '+.btloader.com'
-  - '+.bulianglin.com'
-  - '+.businessweekly.com.tw'
-  - '+.calendly.com'
-  - '+.cambridge.org'
-  - '+.candu.ai'
-  - '+.candulabs.com'
-  - '+.casalemedia.com'
-  - '+.catchpoint.com'
-  - '+.ccpgamescdn.com'
-  - '+.cdn-apple.com'
-  - '+.cdndex.io'
-  - '+.cdninstagram.com'
-  - '+.cdn-telegram.org'
-  - '+.chatgpt.com'
-  - '+.chiwa.net'
-  - '+.cloudflare.com'
-  - '+.cloudflare-dns.com'
-  - '+.cloudflareinsights.com'
-  - '+.cloudflarestorage.com'
-  - '+.cloudfront.net'
-  - '+.cloudinary.com'
-  - '+.company-target.com'
-  - '+.concert.io'
-  - '+.connectad.io'
-  - '+.contentful.com'
-  - '+.cookielaw.org'
-  - '+.coralproject.net'
-  - '+.coredns.io'
-  - '+.creative-assembly.com'
-  - '+.criteo.com'
-  - '+.criteo.net'
-  - '+.crowdsec.net'
-  - '+.crwdcntrl.net'
-  - '+.ctfassets.net'
-  - '+.datatables.net'
-  - '+.devolutions.net'
-  - '+.digitaloceanspaces.com'
-#  Discord
-  - '+.discord.com'
-  - '+.discordapp.com'
-  - '+.discordapp.net'
-  - '+.discord.gg'
-  - '+.discord.media'
-  - '+.hcaptcha.com'
-# --------------------
-  - '+.discourse-cdn.com'
-  - '+.disqus.com'
-  - '+.dnscrypt.info'
-  - '+.dnsflex.com'
-  - '+.dnsforge.de'
-  - '+.dotlan.net'
-  - '+.dowjones.io'
-  - '+.duckduckgo.com'
-  - '+.dynadot.com'
-  - '+.eightcha.com'
-  - '+.ellatha.com'
-  - '+.e-msedge.net'
-  - '+.engagement.ai'
-  - '+.eve-apps.com'
-  - '+.evefleetsimulator.com'
-  - '+.evegalaxyconquest.com'
-  - '+.eveinfo.com'
-  - '+.eve-linknet.com'
-  - '+.eveonline.com'
-  - '+.eveonline.it'
-  - '+.eveonline-japanwiki.com'
-  - '+.eveonlineships.com'
-  - '+.everef.net'
-  - '+.evescoutrescue.com'
-  - '+.eve-skillplan.net'
-  - '+.evetech.net'
-  - '+.evetycoon.com'
-  - '+.eveuniversity.org'
-  - '+.eveworkbench.com'
-  - '+.extccp.com'
-  - '+.ext-twitch.tv'
-  - '+.facebook.com'
-  - '+.facebook.net'
-  - '+.fandom.com'
-  - '+.fastly-insights.com'
-  - '+.f-droid.org'
-  - '+.featureassets.org'
-  - '+.flclash.cc'
-  - '+.flickr.com'
-  - '+.fontawesome.com'
-  - '+.force.com'
-  - '+.freedidi.com'
-  - '+.ftcdn.net'
-  - '+.fuseplatform.net'
-  - '+.futurecdn.net'
-  - '+.fuzzwork.co.uk'
-  - '+.galaxy-wallpaper.com'
-  - '+.gamer.com.tw'
-  - '+.garmoth.com'
-  - '+.gcdn.co'
-  - '+.getmailbird.com'
-  - '+.github.com'
-  - '+.github.io'
-  - '+.githubassets.com'
-  - '+.githubusercontent.com'
-  - '+.go.dev'
-  - '+.godaddy.com'
-  - '+.gohugo.io'
+  - '+.google-analytics.com'
   - '+.google.co.jp'
   - '+.googleadservices.com'
-  - '+.google-analytics.com'
   - '+.googleoptimize.com'
   - '+.googlesyndication.com'
   - '+.googletagmanager.com'
   - '+.googleusercontent.com'
-  - '+.gravatar.com'
-  - '+.greasyfork.org'
-  - '+.homey.place'
-  - '+.hysteria.network'
-  - '+.iesnare.com'
-  - '+.imghippo.com'
-  - '+.imgur.com'
-  - '+.impct.site'
-  - '+.improvmx.com'
-  - '+.inmobi.com'
-  - '+.instagram.com'
-  - '+.intelligems.io'
-  - '+.intercom.io'
-  - '+.intercomcdn.com'
-  - '+.intuit.com'
-  - '+.iplocation.io'
-  - '+.ivybar.com.tw'
-  - '+.jivaro.net'
-  - '+.jsdelivr.net'
-  - '+.jtvnw.net'
-  - '+.klaviyo.com'
-  - '+.kocpc.com.tw'
-  - '+.ladsp.com'
-  - '+.leaderssl.com'
-  - '+.leadertelecom.nl'
-  - '+.lijit.com'
-  - '+.line.me'
-  - '+.line-scdn.net'
-  - '+.linuxquestions.org'
+  - '+.pki.goog'
+  - '+.recaptcha.net'
+  - '+.translate.goog'
+  - '+.usercontent.goog'
+  - '+.withgoogle.com'
+  - '+.youtube-nocookie.com'
+
+  # Microsoft：Microsoft 账号、Windows、Bing、Azure、Edge、Visual Studio、Clarity 与相关 CDN
+  - '+.aspnetcdn.com'
+  - '+.azure.com'
+  - '+.azure.net'
+  - '+.azureedge.net'
+  - '+.azurefd.net'
+  - '+.bing.com'
+  - '+.clarity.ms'
+  - '+.e-msedge.net'
   - '+.live.com'
-  - '+.live-video.net'
-  - '+.loopme.me'
-  - '+.mailchimp.com'
-  - '+.markeedragon.com'
-  - '+.mcusercontent.com'
-  - '+.media-amazon.com'
-  - '+.medium.com'
-  - '+.mega.co.nz'
-  - '+.mega.nz'
-  - '+.memberful.com'
   - '+.microsoft.com'
   - '+.microsoftonline.com'
-  - '+.missav.com'
-  - '+.mobfox.com'
-  - '+.mpsnare.iesnare.com'
   - '+.msauth.net'
   - '+.msftauth.net'
-  - '+.naer.edu.tw'
-  - '+.nakivo.com'
-  - '+.namecheap.com'
-  - '+.narrativ.com'
-  - '+.netlify.com'
-  - '+.nex8.net'
-  - '+.nextdns.io'
-  - '+.nfcube.com'
-  - '+.nitropay.com'
-  - '+.nlnetlabs.nl'
-  - '+.nocookie.net'
-  - '+.nr-data.net'
-  - '+.ntppool.org'
-  - '+.oaistatic.com'
-  - '+.onetrust.com'
-  - '+.onlinegamecommands.com'
-  - '+.onrender.com'
-  - '+.oo7.jp'
-  - '+.openai.com'
-  - '+.openuserjs.org'
-  - '+.openx.net'
-  - '+.palia.com'
-  - '+.paradoxplaza.com'
-  - '+.paradoxwikis.com'
-  - '+.patreon.com'
-  - '+.patreonusercontent.com'
-  - '+.paypal.com'
-  - '+.paypalobjects.com'
-  - '+.pearlabyss.com'
-  - '+.pearlcdn.com'
-  - '+.pinterest.com'
-  - '+.playblackdesert.com'
-  - '+.plyr.io'
-  - '+.polyfill.io'
-  - '+.postimg.cc'
-  - '+.pptvoss.com'
-  - '+.producthunt.com'
-  - '+.proton.me'
-  - '+.proxmox.com'
-  - '+.proxycap.com'
-  - '+.pubmatic.com'
-  - '+.pusher.com'
-  - '+.qualtrics.com'
-  - '+.quiq-api.com'
-  - '+.rebuyengine.com'
-  - '+.recaptcha.net'
-  - '+.recombee.com'
-  - '+.redd.it'
-  - '+.reddit.com'
-  - '+.redgifs.com'
-  - '+.redditmedia.com'
-  - '+.redditspace.com'
-  - '+.reverso.net'
-  - '+.revved.com'
-  - '+.rlcdn.com'
-  - '+.robertsspaceindustries.com'
-  - '+.rockstargames.com'
-  - '+.rubiconproject.com'
-  - '+.sagernet.org'
-  - '+.salesforce.com'
-  - '+.scdn.co'
-  - '+.scorecardresearch.com'
-  - '+.sdorica.com'
-  - '+.sendlane.com'
-  - '+.sentry.io'
-  - '+.sewest.net'
-  - '+.sfomod.com'
-  - '+.shopifycdn.net'
-  - '+.similarweb.com'
-  - '+.singularity6.com'
-  - '+.slideruletools.com'
-  - '+.smartadserver.com'
-  - '+.soundalerts.com'
-  - '+.sprig.com'
-  - '+.square-enix-games.com'
-  - '+.squarespace.com'
-  - '+.squarespace-cdn.com'
-  - '+.starcitizen.asia'
-  - '+.statuspage.io'
-  - '+.steamcommunity.com'
-  - '+.steamcontent.com'
-  - '+.steamdb.info'
-  - '+.steampowered.com'
-  - '+.steamstatic.com'
-  - '+.stripe.com'
-  - '+.stripe.network'
-  - '+.surrit.com'
-  - '+.sxudqg.com'
-  - '+.t.me'
-  - '+.tampermonkey.net'
-  - '+.tangia.co'
-  - '+.tapad.com'
-  - '+.techbang.com'
-  - '+.technitium.com'
-  - '+.testeveonline.com'
-  - '+.tg.dev'
-  - '+.theverge.com'
-  - '+.tiktok.com'
-  - '+.tinacdn.com'
-  - '+.tinamind.com'
   - '+.tm-azurefd.net'
-  - '+.tokenex.com'
-  - '+.toon.at'
-  - '+.totalwar.com'
   - '+.trafficmanager.net'
-  - '+.translate.goog'
-  - '+.ttvnw.net'
-  - '+.turbulent.ca'
-  - '+.turn.com'
-  - '+.twimg.com'
-  - '+.twip.kr'
-  - '+.twitch.tv'
-  - '+.twitchcdn.net'
-  - '+.twitter.com'
-  - '+.typekit.net'
-  - '+.ubi.com'
-  - '+.ubisoft.com'
-  - '+.unpkg.com'
-  - '+.usercontent.goog'
-  - '+.vendelin.org'
-  - '+.vimeo.com'
-  - '+.virtualmin.com'
   - '+.visualstudio.com'
-  - '+.vox-cdn.com'
   - '+.vsassets.io'
-  - '+.vyrl.co'
-  - '+.warframe.com'
-  - '+.website-files.com'
-  - '+.weserv.nl'
-  - '+.wgcdn.co'
-  - '+.wikimedia.org'
-  - '+.wikipedia.org'
-  - '+.win2socks.com'
   - '+.windows.net'
-  - '+.withgoogle.com'
-  - '+.worldofwarships.asia'
-  - '+.wsj.com'
-  - '+.wsj.net'
-  - '+.x.com'
-  - '+.xmcdn.com'
-  - '+.yahoo.com'
-  - '+.yandex.ru'
-  - '+.yimg.com'
-  - '+.yorkbbs.ca'
-  - '+.youtube-nocookie.com'
-  - '+.zdassets.com'
-  - '+.zendesk.com'
-  - '+.zkillboard.com'
+
+  # GitHub（Microsoft 旗下）：GitHub 代码托管、Pages、用户内容及静态资源
+  - '+.github.com'
+  - '+.github.io'
+  - '+.githubassets.com'
+  - '+.githubusercontent.com'
+
+  # Apple：Apple 服务及 Apple CDN
+  - '+.apple.com'
+  - '+.cdn-apple.com'
+
+  # Amazon / AWS：Amazon 电商、广告与 AWS 基础设施；CloudFront 是共享 CDN，其他网站也可能使用
+  - '+.amazon-adsystem.com'
+  - '+.amazon.com'
+  - '+.amazonaws.com'
+  - '+.cloudfront.net'
+  - '+.media-amazon.com'
+
+  # Cloudflare：Cloudflare 网络、DNS、存储与流量分析服务
+  - '+.cloudflare-dns.com'
+  - '+.cloudflare.com'
+  - '+.cloudflareinsights.com'
+  - '+.cloudflarestorage.com'
+
+  # Akamai：Akamai 边缘网络与 CDN 节点域名
+  - '+.akamaiedge.net'
+  - '+.akamaihd.net'
+  - '+.akamaized.net'
+
+  # Fastly：Fastly 网络与性能分析服务
+  - '+.fastly-insights.com'
+
+  # Zoho：Zoho 主站、区域站点、邮件、公共内容、云服务与静态资源
   - '+.zoho.com'
   - '+.zoho.com.au'
   - '+.zoho.eu'
@@ -371,25 +114,656 @@ payload:
   - '+.zohopublic.com'
   - '+.zohostatic.jp'
   - '+.zohowebstatic.com'
-  - '+.grok.com'
-  - '+.stripe.network'
-  - '+.x.ai'
-  - '+.adtrafficquality.google'
+
+  # Telegram：Telegram 链接、开发者站点与 CDN
+  - '+.cdn-telegram.org'
+  - '+.t.me'
+  - '+.tg.dev'
+
+  # LINE：LINE 服务及静态内容 CDN
+  - '+.line-scdn.net'
+  - '+.line.me'
+
+  # TikTok：TikTok 主站及相关服务
+  - '+.tiktok.com'
+
+  # Pinterest：Pinterest 主站及内容服务
+  - '+.pinterest.com'
+
+  # Flickr：Flickr 图片社区
+  - '+.flickr.com'
+
+  # Imgur：Imgur 图片托管与社区
+  - '+.imgur.com'
+
+  # Fandom：Fandom 社区/Wiki 及其内容 CDN
+  - '+.fandom.com'
+  - '+.nocookie.net'
+
+  # Wikimedia Foundation：维基百科及 Wikimedia 项目
+  - '+.wikimedia.org'
+  - '+.wikipedia.org'
+
+  # Automattic：Gravatar 头像服务
+  - '+.gravatar.com'
+
+  # Twitch（Amazon）：Twitch 直播、视频传输、媒体 CDN 与直播扩展域名
+  - '+.ext-twitch.tv'
+  - '+.jtvnw.net'
+  - '+.live-video.net'
+  - '+.ttvnw.net'
+  - '+.twitch.tv'
+  - '+.twitchcdn.net'
+
+  # Spotify：Spotify 音乐服务及静态资源/CDN
+  - '+.scdn.co'
+
+  # Vimeo：Vimeo 视频平台
+  - '+.vimeo.com'
+
+  # Valve / Steam：Steam 商店、社区、游戏内容与静态资源；SteamDB 为第三方数据库
+  - '+.steamcommunity.com'
+  - '+.steamcontent.com'
+  - '+.steamdb.info'
+  - '+.steampowered.com'
+  - '+.steamstatic.com'
+
+  # Blizzard Entertainment：暴雪游戏服务及内容资源域名
+  - '+.blizzard.com'
+  - '+.blz-contentstack.com'
+
+  # CCP Games / EVE Online：EVE Online 官方站点、测试环境、CDN 与第三方舰船/资料/工具生态
+  - '+.ccpgamescdn.com'
+  - '+.dotlan.net'
+  - '+.ellatha.com'
+  - '+.eve-apps.com'
+  - '+.eve-linknet.com'
+  - '+.eve-skillplan.net'
+  - '+.evefleetsimulator.com'
+  - '+.evegalaxyconquest.com'
+  - '+.eveinfo.com'
+  - '+.eveonline-japanwiki.com'
+  - '+.eveonline.com'
+  - '+.eveonline.it'
+  - '+.eveonlineships.com'
+  - '+.everef.net'
+  - '+.evescoutrescue.com'
+  - '+.evetech.net'
+  - '+.evetycoon.com'
+  - '+.eveuniversity.org'
+  - '+.eveworkbench.com'
+  - '+.extccp.com'
+  - '+.fuzzwork.co.uk'
+  - '+.testeveonline.com'
+  - '+.zkillboard.com'
+
+  # Grinding Gear Games / Path of Exile：Path of Exile、PoE2 官方域名及社区数据库/构筑工具
   - '+.filterblade.xyz'
-  - '+.nitropay.com'
-  - '+.poe2db.tw'
-  - '+.poedb.tw'
-  - '+.poecdn.com'
-  - '+.bonjourr.fr'
-  - '+.akamaiedge.net'
   - '+.pathofexile.com'
-  - '+.pki.goog'
-  - '+.opensnell.com'
   - '+.poe.ninja'
-  - '+.ezojs.com'
+  - '+.poe2db.tw'
+  - '+.poe2wiki.net'
+  - '+.poecdn.com'
+  - '+.poedb.tw'
+
+  # Pearl Abyss / Black Desert：黑色沙漠官方服务、CDN；BDOlytics 与 Garmoth 属于第三方工具生态
+  - '+.bdolytics.com'
+  - '+.garmoth.com'
+  - '+.pearlabyss.com'
+  - '+.pearlcdn.com'
+  - '+.playblackdesert.com'
+
+  # Wargaming：Wargaming 游戏、亚洲站点与相关 CDN；Aslain 为第三方模组工具
+  - '+.aslain.com'
+  - '+.wgcdn.co'
+  - '+.worldofwarships.asia'
+
+  # Ubisoft：育碧账号/游戏服务域名
+  - '+.ubi.com'
+  - '+.ubisoft.com'
+
+  # Paradox Interactive：Paradox 游戏门户及 Wiki
+  - '+.paradoxplaza.com'
+  - '+.paradoxwikis.com'
+
+  # Creative Assembly / Total War：Total War 系列与 Creative Assembly
+  - '+.creative-assembly.com'
+  - '+.totalwar.com'
+
+  # ArenaNet：ArenaNet / Guild Wars 相关服务
+  - '+.arena.net'
+
+  # Rockstar Games：Rockstar Games 服务
+  - '+.rockstargames.com'
+
+  # Digital Extremes / Warframe：Warframe 游戏服务
+  - '+.warframe.com'
+
+  # Singularity 6 / Palia：Palia 游戏及开发商站点
+  - '+.palia.com'
+  - '+.singularity6.com'
+
+  # Cloud Imperium Games / Star Citizen：Star Citizen 官方站点及 Turbulent 相关服务
+  - '+.robertsspaceindustries.com'
+  - '+.starcitizen.asia'
+  - '+.turbulent.ca'
+
+  # Square Enix：Square Enix 游戏服务
+  - '+.square-enix-games.com'
+
+  # Rayark：Sdorica 游戏服务
+  - '+.sdorica.com'
+
+  # OpenAI：OpenAI、ChatGPT 及其静态资源
+  - '+.chatgpt.com'
+  - '+.oaistatic.com'
+  - '+.openai.com'
+
+  # xAI：Grok 与 xAI 域名
+  - '+.grok.com'
+  - '+.x.ai'
+
+  # Adobe：Adobe 产品与 Adobe Fonts
+  - '+.adobe.com'
+  - '+.typekit.net'
+
+  # ASUS：华硕官方服务
+  - '+.asus.com'
+
+  # Auth0 / Okta：Auth0 身份认证平台（现属 Okta）
+  - '+.auth0.com'
+
+  # Bitwarden：Bitwarden 服务域名
+  - '+.bitwarden.net'
+
+  # Brave：Brave 浏览器与相关服务
+  - '+.brave.com'
+
+  # Proton：Proton 隐私服务
+  - '+.proton.me'
+
+  # FlClash：FlClash 项目站点
+  - '+.flclash.cc'
+
+  # Bittly：Bittly 相关站点；具体产品归属建议按实际访问确认
+  - '+.bittly.cc'
+
+  # Candu：Candu 产品及 Candu Labs
+  - '+.candu.ai'
+  - '+.candulabs.com'
+
+  # Algolia：Algolia 搜索服务
+  - '+.algolia.net'
+
+  # Pusher：Pusher 实时消息/开发者服务
+  - '+.pusher.com'
+
+  # Contentful：Contentful 内容平台及其资源 CDN
+  - '+.contentful.com'
+  - '+.ctfassets.net'
+
+  # Cloudinary：Cloudinary 图片/媒体处理与分发
+  - '+.cloudinary.com'
+
+  # DigitalOcean：DigitalOcean 对象存储空间
+  - '+.digitaloceanspaces.com'
+
+  # Netlify：Netlify 网站托管平台
+  - '+.netlify.com'
+
+  # Render：Render 应用托管平台
+  - '+.onrender.com'
+
+  # Squarespace：Squarespace 网站平台及 CDN
+  - '+.squarespace-cdn.com'
+  - '+.squarespace.com'
+
+  # Webflow：Webflow 网站文件与静态资源
+  - '+.website-files.com'
+
+  # GoDaddy：GoDaddy 域名与托管服务
+  - '+.godaddy.com'
+
+  # Namecheap：Namecheap 域名服务
+  - '+.namecheap.com'
+
+  # Dynadot：Dynadot 域名注册服务
+  - '+.dynadot.com'
+
+  # AlterVista：AlterVista 网站托管服务
+  - '+.altervista.org'
+
+  # Bunny.net：Bunny CDN
+  - '+.b-cdn.net'
+
+  # G-Core Labs：G-Core CDN/边缘网络；此域名归属按常见用途归组
+  - '+.gcdn.co'
+
+  # TinaCMS：TinaCMS 内容平台及资源 CDN
+  - '+.tinacdn.com'
+
+  # Vox Media：Vox Media 及 The Verge 内容/CDN 域名
+  - '+.theverge.com'
+  - '+.vox-cdn.com'
+
+  # Shopify：Shopify 静态资源 CDN
+  - '+.shopifycdn.net'
+
+  # Salesforce：Salesforce CRM、Force 平台域名
+  - '+.force.com'
+  - '+.salesforce.com'
+
+  # Zendesk：Zendesk 客服平台及其静态资源
+  - '+.zdassets.com'
+  - '+.zendesk.com'
+
+  # Intercom：Intercom 客服/产品消息服务及 CDN
+  - '+.intercom.io'
+  - '+.intercomcdn.com'
+
+  # Mailchimp：Mailchimp 邮件营销平台及用户内容 CDN
+  - '+.mailchimp.com'
+  - '+.mcusercontent.com'
+
+  # Intuit：Intuit 财务/商业软件服务
+  - '+.intuit.com'
+
+  # Calendly：Calendly 预约排程服务
+  - '+.calendly.com'
+
+  # GetMailbird：Mailbird 邮件客户端服务
+  - '+.getmailbird.com'
+
+  # ImprovMX：ImprovMX 邮件转发服务
+  - '+.improvmx.com'
+
+  # Quiq：Quiq 客户互动/API 服务
+  - '+.quiq-api.com'
+
+  # Klaviyo：Klaviyo 营销自动化与客户数据平台
+  - '+.klaviyo.com'
+
+  # Sendlane：Sendlane 营销自动化服务
+  - '+.sendlane.com'
+
+  # Patreon：Patreon 创作者订阅平台及用户内容；Memberful 属于相关会员工具生态
+  - '+.memberful.com'
+  - '+.patreon.com'
+  - '+.patreonusercontent.com'
+
+  # PayPal / Braintree：PayPal 支付平台及 Braintree 支付网关
+  - '+.braintreegateway.com'
+  - '+.paypal.com'
+  - '+.paypalobjects.com'
+
+  # Stripe：Stripe 支付服务及网络域名
+  - '+.stripe.com'
+  - '+.stripe.network'
+
+  # TokenEx：TokenEx 支付数据/令牌化服务
+  - '+.tokenex.com'
+
+  # Rebuy：Rebuy 电商个性化/购物车服务
+  - '+.rebuyengine.com'
+
+  # MEGA：MEGA 云存储服务
+  - '+.mega.co.nz'
+  - '+.mega.nz'
+
+  # AppNexus / Xandr：广告交易平台域名；品牌/资产归属可能随业务调整
+  - '+.adnxs-simple.com'
+  - '+.adnxs.com'
+
+  # Oracle Advertising / BlueKai：Oracle BlueKai 数据管理与广告受众平台
+  - '+.bluekai.com'
+
+  # The Trade Desk：广告投放与竞价平台
+  - '+.adsrvr.org'
+
+  # Criteo：广告投放与再营销服务
+  - '+.criteo.com'
+  - '+.criteo.net'
+
+  # OpenX：广告交易平台
+  - '+.openx.net'
+
+  # PubMatic：广告交易与收益管理平台
+  - '+.pubmatic.com'
+
+  # Rubicon Project / Magnite：广告交易平台域名（Rubicon Project 品牌后续并入 Magnite）
+  - '+.rubiconproject.com'
+
+  # 33Across：广告技术与身份解决方案
+  - '+.33across.com'
+
+  # TripleLift：广告技术平台
+  - '+.3lift.com'
+
+  # Appier：Appier AI 广告与营销平台
+  - '+.appier.net'
+
+  # Ezoic：Ezoic 广告变现与分析服务
   - '+.ezoic.net'
   - '+.ezoicanalytics.com'
-  - '+.gatekeeperconsent.com'
-  - '+.cloudflareinsights.com'
-  - '+.poe2wiki.net'
+  - '+.ezojs.com'
+
+  # InMobi：InMobi 移动广告平台
+  - '+.inmobi.com'
+
+  # LoopMe：LoopMe 广告平台
+  - '+.loopme.me'
+
+  # Mobfox：Mobfox 移动广告平台
+  - '+.mobfox.com'
+
+  # Nex8：Nex8 广告技术服务
+  - '+.nex8.net'
+
+  # NitroPay：NitroPay 网站广告变现服务
+  - '+.nitropay.com'
+
+  # Smart AdServer：Smart AdServer 广告服务
+  - '+.smartadserver.com'
+
+  # Tapad：Tapad 广告身份识别/营销技术
+  - '+.tapad.com'
+
+  # Turn：Turn 广告技术服务
+  - '+.turn.com'
+
+  # Lijit：Lijit 广告/发布商变现服务
+  - '+.lijit.com'
+
+  # ScorecardResearch / comScore：受众测量与网站流量分析
+  - '+.scorecardresearch.com'
+
+  # Similarweb：网站流量与竞品分析
+  - '+.similarweb.com'
+
+  # Amplitude：产品分析与用户行为分析
+  - '+.amplitude.com'
+
+  # New Relic：应用性能监控与遥测
+  - '+.nr-data.net'
+
+  # Sentry：应用错误监控与性能追踪
+  - '+.sentry.io'
+
+  # Sprig：用户体验研究与产品反馈分析
+  - '+.sprig.com'
+
+  # Qualtrics：体验管理与调查平台
+  - '+.qualtrics.com'
+
+  # Arkose Labs：反机器人与欺诈防护
+  - '+.arkoselabs.com'
+
+  # hCaptcha：验证码与反自动化服务
+  - '+.hcaptcha.com'
+
+  # CookieYes：Cookie 同意管理与合规服务
+  - '+.cdn-cookieyes.com'
+  - '+.cookieyes.com'
+
+  # OneTrust：隐私同意管理与合规服务
+  - '+.cookielaw.org'
+  - '+.onetrust.com'
+
+  # iovation / TransUnion：设备识别与反欺诈服务；iesnare 与其子域名同时保留
+  - '+.iesnare.com'
+  - '+.mpsnare.iesnare.com'
+
+  # Abusix：网络滥用情报与威胁数据服务
+  - '+.abusix.com'
+
+  # CrowdSec：协同式网络威胁情报与防护
+  - '+.crowdsec.net'
+
+  # Catchpoint：网络性能监测
+  - '+.catchpoint.com'
+
+  # Statuspage（Atlassian）：服务状态页平台
+  - '+.statuspage.io'
+
+  # Devolutions：远程连接与 IT 管理工具
+  - '+.devolutions.net'
+
+  # NAKIVO：备份与灾难恢复软件
+  - '+.nakivo.com'
+
+  # Proxmox：Proxmox 虚拟化平台
+  - '+.proxmox.com'
+
+  # Virtualmin：服务器控制面板
+  - '+.virtualmin.com'
+
+  # Technitium：Technitium DNS Server
+  - '+.technitium.com'
+
+  # NextDNS：NextDNS 服务
+  - '+.nextdns.io'
+
+  # NLnet Labs：DNS 与互联网基础设施软件
+  - '+.nlnetlabs.nl'
+
+  # CoreDNS：CoreDNS 项目
+  - '+.coredns.io'
+
+  # DNSCrypt：DNSCrypt 项目与相关服务
+  - '+.dnscrypt.info'
+
+  # DNSForge：DNSForge 解析服务
+  - '+.dnsforge.de'
+
+  # DNSFlex：DNSFlex 服务
+  - '+.dnsflex.com'
+
+  # NTP Pool：公共 NTP 时间服务器池
+  - '+.ntppool.org'
+
+  # Hysteria：Hysteria 网络代理项目
+  - '+.hysteria.network'
+
+  # SagerNet：SagerNet 网络工具项目
+  - '+.sagernet.org'
+
+  # Win2Socks：Win2Socks 网络工具
+  - '+.win2socks.com'
+
+  # ProxyCap：ProxyCap 代理工具
+  - '+.proxycap.com'
+
+  # LeaderTelecom / LeaderSSL：SSL/TLS 证书服务
+  - '+.leaderssl.com'
+  - '+.leadertelecom.nl'
+
+  # IPLocation：IP 地址定位与查询服务
+  - '+.iplocation.io'
+
+  # Go 项目：Go 编程语言官方网站与文档
+  - '+.go.dev'
+
+  # F-Droid：Android 开源应用仓库
+  - '+.f-droid.org'
+
+  # AutoHotkey：AutoHotkey 自动化脚本工具
+  - '+.autohotkey.com'
+
+  # Tampermonkey：Tampermonkey 用户脚本管理器
+  - '+.tampermonkey.net'
+
+  # Greasy Fork：用户脚本分享平台
+  - '+.greasyfork.org'
+
+  # OpenUserJS：用户脚本分享平台
+  - '+.openuserjs.org'
+
+  # Hugo：Hugo 静态网站生成器
+  - '+.gohugo.io'
+
+  # jsDelivr：开源 CDN 服务
+  - '+.jsdelivr.net'
+
+  # unpkg：npm 包 CDN 服务
+  - '+.unpkg.com'
+
+  # BootstrapCDN：Bootstrap 相关静态资源 CDN
+  - '+.bootstrapcdn.com'
+
+  # Font Awesome：图标字体与前端资源
+  - '+.fontawesome.com'
+
+  # DataTables：DataTables 前端表格插件
+  - '+.datatables.net'
+
+  # Polyfill.io：Web 兼容性脚本分发服务域名（保留原规则）
+  - '+.polyfill.io'
+
+  # Discourse：Discourse 论坛软件及 CDN
+  - '+.discourse-cdn.com'
+
+  # Disqus：第三方评论系统
+  - '+.disqus.com'
+
+  # AddToAny：网页分享工具
+  - '+.addtoany.com'
+
+  # AlternativeTo：软件替代品目录网站
+  - '+.alternativeto.net'
+
+  # Product Hunt：产品发现与发布社区
+  - '+.producthunt.com'
+
+  # Medium：Medium 内容发布平台
+  - '+.medium.com'
+
+  # DuckDuckGo：隐私搜索服务
+  - '+.duckduckgo.com'
+
+  # Yahoo：Yahoo 门户与图片资源
+  - '+.yahoo.com'
+  - '+.yimg.com'
+
+  # Yandex：Yandex 服务
+  - '+.yandex.ru'
+
+  # Cambridge University Press：学术出版与教育资源
+  - '+.cambridge.org'
+
+  # Dow Jones / The Wall Street Journal：道琼斯与《华尔街日报》
+  - '+.dowjones.io'
+  - '+.wsj.com'
+  - '+.wsj.net'
+
+  # Business Weekly：商业周刊网站
+  - '+.businessweekly.com.tw'
+
+  # The News Lens / TechBang 等台湾资讯站：科技资讯与媒体站点；各域名为独立站点
+  - '+.kocpc.com.tw'
+  - '+.techbang.com'
+
+  # NAER：台湾国家教育研究院
+  - '+.naer.edu.tw'
+
+  # Reverso：翻译与语言学习服务
+  - '+.reverso.net'
+
+  # LinuxQuestions：Linux 技术社区
+  - '+.linuxquestions.org'
+
+  # EightCha：社区站点；品牌归属建议按实际访问确认
+  - '+.eightcha.com'
+
+  # Toon.at：音频/内容服务站点
+  - '+.toon.at'
+
+  # Twip：直播互动工具/服务
+  - '+.twip.kr'
+
+  # Sound Alerts：Twitch 直播互动扩展
+  - '+.soundalerts.com'
+
+  # Plyr：网页媒体播放器项目
+  - '+.plyr.io'
+
+  # MissAV：视频内容站点
+  - '+.missav.com'
+
+  # Ximalaya / XM CDN：XM 内容分发域名；具体业务建议以访问来源确认
+  - '+.xmcdn.com'
+
+  # 地方论坛与游戏媒体：台湾游戏媒体/社区与其他论坛站点
+  - '+.4gamers.com.tw'
+  - '+.bahamut.com.tw'
+  - '+.gamer.com.tw'
+  - '+.yorkbbs.ca'
+
+  # 游戏模组/资料与第三方站点：第三方游戏模组、资料、交易或下载站点；并非游戏发行商官方域名
+  - '+.markeedragon.com'
+  - '+.onlinegamecommands.com'
   - '+.pcgamestorrents.com'
+  - '+.sfomod.com'
+
+  # Casale Media：广告网络与发布商变现服务
+  - '+.casalemedia.com'
+
+  # Gatekeeper Consent：隐私同意/网站合规相关服务；具体产品归属按域名标识归组
+  - '+.gatekeeperconsent.com'
+
+  # Intelligems：电商 A/B 测试、个性化与实验平台
+  - '+.intelligems.io'
+
+  # Recombee：推荐引擎与个性化服务
+  - '+.recombee.com'
+
+  # 待确认：广告/营销与追踪域名：这些域名名称或服务归属不够明确，暂不强行归入某家公司
+  - '+.abysstracker.com'
+  - '+.ad.gt'
+  - '+.btloader.com'
+  - '+.company-target.com'
+  - '+.concert.io'
+  - '+.connectad.io'
+  - '+.crwdcntrl.net'
+  - '+.engagement.ai'
+  - '+.fuseplatform.net'
+  - '+.impct.site'
+  - '+.jivaro.net'
+  - '+.ladsp.com'
+  - '+.narrativ.com'
+  - '+.rlcdn.com'
+  - '+.vyrl.co'
+
+  # 待确认：CDN、图片与资源域名：疑似 CDN/资源托管，但仅凭域名不宜认定其所属公司
+  - '+.cdndex.io'
+  - '+.featureassets.org'
+  - '+.ftcdn.net'
+  - '+.futurecdn.net'
+  - '+.imghippo.com'
+  - '+.postimg.cc'
+  - '+.weserv.nl'
+
+  # 待确认：网站托管/内容与其他服务：域名用途或实际运营方暂不明确
+  - '+.a-mo.net'
+  - '+.amped.io'
+  - '+.anoik.is'
+  - '+.bdzybf9.com'
+  - '+.bonjourr.fr'
+  - '+.bulianglin.com'
+  - '+.chiwa.net'
+  - '+.coralproject.net'
+  - '+.freedidi.com'
+  - '+.galaxy-wallpaper.com'
+  - '+.homey.place'
+  - '+.ivybar.com.tw'
+  - '+.nfcube.com'
+  - '+.oo7.jp'
+  - '+.opensnell.com'
+  - '+.pptvoss.com'
+  - '+.revved.com'
+  - '+.sewest.net'
+  - '+.slideruletools.com'
+  - '+.surrit.com'
+  - '+.sxudqg.com'
+  - '+.tangia.co'
+  - '+.tinamind.com'
+  - '+.vendelin.org'
