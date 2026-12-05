@@ -1,17 +1,15 @@
 payload:
-# Steam
-  - '+.steampowered.com'
 # Google
-  - '+.google.com'
-# Youtube
   - '+.doubleclick.net'
   - '+.ggpht.com'
-  - '+.googleapis.com'
+  - '+.google.com'
+  - '+.googleusercontent.com'
   - '+.googlevideo.com'
   - '+.gstatic.com'
-  - '+.youtu.be'
   - '+.youtube.com'
   - '+.ytimg.com'
+  - '+.googleapis.com'
+  - '+.youtu.be'
 # 推特
   - '+.x.com'
   - '+.twitter.com'
