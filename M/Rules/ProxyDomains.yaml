@@ -161,6 +161,7 @@ payload:
   - '+.vimeo.com'
 
   # Valve / Steam：Steam 商店、社区、游戏内容与静态资源；SteamDB 为第三方数据库
+  - '+.steampowered.com'
   - '+.steamcommunity.com'
   - '+.steamcontent.com'
   - '+.steamdb.info'
