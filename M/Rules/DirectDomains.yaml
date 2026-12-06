@@ -1,5 +1,6 @@
 payload:
 
+  - '+.gree.com'
 # 阿里巴巴
   - '+.aliapp.org'
   - '+.alibaba.com'
@@ -41,6 +42,7 @@ payload:
   - '+.tencent-cloud.net'
   - '+.wechat.com'
   - '+.servicewechat.com'
+  - '+.weixinbridge.com'
   - '+.gtimg.cn'
   - '+.gtimg.com'
   - '+.myapp.com'
