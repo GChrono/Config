@@ -96,6 +96,7 @@ payload:
   - '+.akamaiedge.net'
   - '+.akamaihd.net'
   - '+.akamaized.net'
+  - '+.akadns.net'
 
   # Fastly：Fastly 网络与性能分析服务
   - '+.fastly-insights.com'
