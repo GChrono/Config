@@ -40,6 +40,7 @@ payload:
   - '+.tencent.com'
   - '+.tencent-cloud.net'
   - '+.wechat.com'
+  - '+.servicewechat.com'
   - '+.gtimg.cn'
   - '+.gtimg.com'
   - '+.myapp.com'
