@@ -393,9 +393,9 @@ payload:
   - '+.patreonusercontent.com'
 
   # PayPal / Braintree：PayPal 支付平台及 Braintree 支付网关
-  - '+.braintreegateway.com'
-  - '+.paypal.com'
-  - '+.paypalobjects.com'
+#  - '+.braintreegateway.com'
+#  - '+.paypal.com'
+#  - '+.paypalobjects.com'
 
   # Stripe：Stripe 支付服务及网络域名
   - '+.stripe.com'
