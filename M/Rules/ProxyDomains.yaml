@@ -43,7 +43,7 @@ payload:
   - '+.googletagmanager.com'
   - '+.googleusercontent.com'
   - '+.pki.goog'
-  - '+.recaptcha.net'
+#  - '+.recaptcha.net'
   - '+.translate.goog'
   - '+.usercontent.goog'
   - '+.withgoogle.com'
