@@ -8,6 +8,7 @@ payload:
   - '+.discord.media'
   - '+.discordapp.com'
   - '+.discordapp.net'
+  - '+.discordsays.com'
 
   # Reddit：Reddit 主站、短链接、媒体资源与静态资源
   - '+.redd.it'
