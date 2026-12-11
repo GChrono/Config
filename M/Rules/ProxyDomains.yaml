@@ -207,6 +207,7 @@ payload:
   - '+.poe2wiki.net'
   - '+.poecdn.com'
   - '+.poedb.tw'
+  - '+.pacloudflare.com'
 
   # Pearl Abyss / Black Desert：黑色沙漠官方服务、CDN；BDOlytics 与 Garmoth 属于第三方工具生态
   - '+.bdolytics.com'
