@@ -199,16 +199,17 @@ payload:
   - '+.testeveonline.com'
   - '+.zkillboard.com'
 
-  # Grinding Gear Games / Path of Exile：Path of Exile、PoE2 官方域名及社区数据库/构筑工具
-  - '+.filterblade.xyz'
+  # Grinding Gear Games 
   - '+.pathofexile.com'
-  - '+.poe.ninja'
+  - '+.poecdn.com'
+
+# Path of Exile：Path of Exile、PoE2 官方域名及社区数据库/构筑工具
+  - '+.poedb.tw'
   - '+.poe2db.tw'
   - '+.poe2wiki.net'
-  - '+.poecdn.com'
-  - '+.poedb.tw'
-  - '+.pacloudflare.com'
-
+  - '+.poe.ninja'
+  - '+.filterblade.xyz'
+  
   # Pearl Abyss / Black Desert：黑色沙漠官方服务、CDN；BDOlytics 与 Garmoth 属于第三方工具生态
   - '+.bdolytics.com'
   - '+.garmoth.com'
